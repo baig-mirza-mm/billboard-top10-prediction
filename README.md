@@ -7,7 +7,12 @@ A DATA 443 group project at the University of Calgary examining whether Spotify 
 The objective was to compare the predictive value of audio features against information about the artist and the era in which a song charted. The target is binary: a song is classified as a Top 10 hit if its best recorded chart position is 10 or better.
 
 - [Analysis notebook](Billboard_Top10_Prediction.ipynb)
-- [Interactive Tableau dashboard](https://public.tableau.com/views/DATA443_Final_Project_Dashboard/Dashboard1)
+
+## Interactive Dashboard
+
+[![Tableau Dashboard](visuals/dashboard.png)](https://public.tableau.com/views/DATA443_Final_Project_Dashboard/Dashboard1)
+
+[View interactive dashboard on Tableau Public](https://public.tableau.com/views/DATA443_Final_Project_Dashboard/Dashboard1)
 
 ## Data
 
